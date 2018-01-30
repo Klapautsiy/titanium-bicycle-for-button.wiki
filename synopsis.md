@@ -1,8 +1,4 @@
 ***
-  
-[translate into English](https://translate.google.com/translate?act=url&depth=1&hl=ru&ie=UTF8&prev=_t&rurl=translate.google.com&sl=ru&sp=nmt4&tl=en&u=https://github.com/Klapautsiy/titanium-bicycle-for-button/wiki)
-  
-***
 ***
   
 **титановый велосипед для кнопки**  
